@@ -142,19 +142,3 @@ h1:before, .anchor:before {
     font-weight: 600;
     white-space: nowrap;
 }
-
-.visitor-stats {
-    margin-top: 1.5em;
-    padding-top: .9em;
-    border-top: 1px solid #efefef;
-    color: #757575;
-    font-size: .9em;
-
-    .visitor-stats-line {
-        margin-bottom: .2em;
-
-        &:last-child {
-            margin-bottom: 0;
-        }
-    }
-}

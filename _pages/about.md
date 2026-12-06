@@ -8,18 +8,9 @@ redirect_from:
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
-
 <span class='anchor' id='about-me'></span>
 
 I am a PhD student at Fudan University. My research interests include AI security and AI safety, with a focus on the safety of text-to-image generation models.
-
-My publications have received in total <a href='https://scholar.google.com/citations?user=AIxm9uAAAAAJ'>google scholar citations <strong><span id='total_cit'>11</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=AIxm9uAAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
 
 
 # 📖 Educations
@@ -30,7 +21,7 @@ My publications have received in total <a href='https://scholar.google.com/citat
   - GPA: 3.78 / 4.00, Major rank: 2 / 105
 
 # 🔥 News
-- To be updated.
+- Nov 2026 SSV-Guard is accepted to KDD 2027.
 
 # 💻 Internships
 - To be updated.
@@ -53,7 +44,6 @@ My publications have received in total <a href='https://scholar.google.com/citat
       <a href="https://arxiv.org/abs/2411.10329">[Website]</a>
       <a href="https://arxiv.org/pdf/2411.10329">[Paper]</a>
       <!-- Add a Hugging Face link here when available. -->
-      <span class="pub-citations">Citations: <span class="show_paper_citations" data="AIxm9uAAAAAJ:9yKSN-GCB0IC"></span></span>
     </div>
   </li>
 </ul>
@@ -62,3 +52,4 @@ My publications have received in total <a href='https://scholar.google.com/citat
 
 - **Shanghai Outstanding Graduate** — Shanghai
 - **Undergraduate Honors Certificate** — Fudan University
+- **Top Talent Award** in Computer Science — Fudan University
