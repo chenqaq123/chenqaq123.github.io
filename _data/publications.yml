@@ -1,0 +1,23 @@
+main:
+  - title: "Adaptive Concept Erasure in Diffusion Models via Sparse Steering Vectors"
+    authors: "<strong>Guanxu Chen</strong>, Huming Qiu, Mi Zhang, Zhenxing Qian, Yun Xiong, Xiaoyang Wang, Zhibo Zhang, Min Yang"
+    conference_short: "KDD 2027"
+    conference: "ACM SIGKDD Conference on Knowledge Discovery and Data Mining <strong>(KDD)</strong>, 2027."
+    image: "/images/pub_ssv_guard_teaser.png"
+    # pdf:
+    # code:
+    # page:
+    # bibtex:
+    # notes:
+
+  - title: "Safe Text-to-Image Generation: Simply Sanitize the Prompt Embedding"
+    authors: "Huming Qiu, <strong>Guanxu Chen</strong>, Mi Zhang, Xiaohan Zhang, Xiaoyu You, Min Yang"
+    conference_short: "arXiv 2024"
+    conference: "arXiv preprint arXiv:2411.10329, 2024."
+    pdf: "https://arxiv.org/pdf/2411.10329"
+    website: "https://arxiv.org/abs/2411.10329"
+    image: "/images/pub_sanitize_teaser.png"
+    # code:
+    # huggingface:
+    # bibtex:
+    # notes:

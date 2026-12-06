@@ -6,7 +6,7 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Chen Guanxu"
+title                    : "Guanxu Chen"
 description              : "Trustworthy AI"
 repository               : "chenqaq123/chenqaq123.github.io"
 google_scholar_stats_use_cdn : true
@@ -21,9 +21,9 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Chen Guanxu"
+  name             : "Guanxu Chen"
   avatar           : "images/profile_cropped.png"
-  bio              : "PhD student in Fudan University "
+  bio              : "Ph.D. Student at Fudan University"
   location         : "Shanghai, China"
   employer         :
   pubmed           : 

@@ -132,8 +132,10 @@
   @include breakpoint($medium) {
     font-size: $type-size-3;
   }
-  font-family: $sans-serif;
+  font-family: $header-font-family;
   font-size: $type-size-4;
+  font-weight: 600;
+  color: $heading-color;
 }
 
 .author__bio {
@@ -184,9 +186,9 @@
   list-style-type: none;
   border: 1px solid $border-color;
   border-radius: $border-radius;
-  background: #fff;
+  background: $surface-color;
   z-index: -1;
-  box-shadow: 0 0 10px rgba(#000, 0.25);
+  box-shadow: 0 4px 14px rgba(#000, 0.45);
   cursor: default;
 
   @include breakpoint($large) {
@@ -225,7 +227,7 @@
     width: 0;
     border-style: solid;
     border-width: 0 10px 10px;
-    border-color: #fff transparent;
+    border-color: $surface-color transparent;
     z-index: 1;
 
     @include breakpoint($large) {
@@ -235,6 +237,13 @@
 
   li {
     white-space: nowrap;
+    color: $text-color;
+
+    i, .fa, .fas, .fab, .ai, .svg-inline--fa, svg {
+      color: $heading-color;
+      fill: currentColor;
+      transition: color 0.15s ease;
+    }
   }
 
   a {
@@ -243,26 +252,37 @@
     padding-right: 5px;
     padding-top: 2px;
     padding-bottom: 2px;
-    color: inherit;
+    color: $text-color;
     font-size: $type-size-5;
     text-decoration: none;
 
     &:hover {
-      text-decoration: underline;
+      color: $link-color-hover;
+      text-decoration: none;
+
+      i, .fa, .fas, .fab, .ai, .svg-inline--fa, svg {
+        color: $link-color-hover;
+      }
     }
   }
 }
 
 .author__urls_sm{
   padding: .25em;
-  font-size: 1.75em;
+  font-size: 1.5em;
   display: block;
   a {
-    color: inherit;
+    color: $heading-color;
     text-decoration: none;
+    margin-right: 0.25em;
     &:hover {
-      text-decoration: underline;
+      color: $link-color-hover;
+      text-decoration: none;
     }
+  }
+  i, .fa, .fas, .fab, .ai, svg {
+    color: inherit;
+    fill: currentColor;
   }
   @include breakpoint($large) {
     display: none;

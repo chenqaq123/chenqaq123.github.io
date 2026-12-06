@@ -1,0 +1,58 @@
+<div class="publications">
+  <ol class="bibliography">
+    {% for link in site.data.publications.main %}
+    <li>
+      <div class="pub-row{% unless link.image %} pub-row--compact{% endunless %}">
+        <div class="pub-abbr">
+          {% if link.image %}
+            <img src="{{ link.image }}" class="pub-teaser" alt="{{ link.title }}">
+          {% endif %}
+          {% if link.conference_short %}
+            <abbr class="pub-badge{% unless link.image %} pub-badge--inline{% endunless %}">{{ link.conference_short }}</abbr>
+          {% endif %}
+        </div>
+        <div class="pub-body">
+          <div class="pub-title">
+            {% if link.pdf %}
+              <a href="{{ link.pdf }}" target="_blank" rel="noopener">{{ link.title }}</a>
+            {% elsif link.website %}
+              <a href="{{ link.website }}" target="_blank" rel="noopener">{{ link.title }}</a>
+            {% elsif link.page %}
+              <a href="{{ link.page }}" target="_blank" rel="noopener">{{ link.title }}</a>
+            {% else %}
+              {{ link.title }}
+            {% endif %}
+          </div>
+          <div class="pub-author">{{ link.authors }}</div>
+          {% if link.conference %}
+            <div class="pub-periodical"><em>{{ link.conference }}</em></div>
+          {% endif %}
+          <div class="pub-links">
+            {% if link.pdf %}
+              <a href="{{ link.pdf }}" class="pub-btn" role="button" target="_blank" rel="noopener">PDF</a>
+            {% endif %}
+            {% if link.website %}
+              <a href="{{ link.website }}" class="pub-btn" role="button" target="_blank" rel="noopener">Website</a>
+            {% endif %}
+            {% if link.page %}
+              <a href="{{ link.page }}" class="pub-btn" role="button" target="_blank" rel="noopener">Project Page</a>
+            {% endif %}
+            {% if link.code %}
+              <a href="{{ link.code }}" class="pub-btn" role="button" target="_blank" rel="noopener">Code</a>
+            {% endif %}
+            {% if link.huggingface %}
+              <a href="{{ link.huggingface }}" class="pub-btn" role="button" target="_blank" rel="noopener">Hugging Face</a>
+            {% endif %}
+            {% if link.bibtex %}
+              <a href="{{ link.bibtex }}" class="pub-btn" role="button" target="_blank" rel="noopener">BibTex</a>
+            {% endif %}
+            {% if link.notes %}
+              <strong class="pub-note"><em>{{ link.notes }}</em></strong>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+</div>

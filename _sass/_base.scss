@@ -10,10 +10,12 @@ html {
 body {
   margin: 0;
   padding: 0;
-  padding-bottom: 0em;
+  padding-bottom: 2em;
   color: $text-color;
   font-family: $global-font-family;
-  line-height: 1.5;
+  font-weight: 400;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
 
   &.overflow--hidden {
     /* when primary navigation is visible, the content in the background won't scroll */
@@ -21,17 +23,23 @@ body {
   }
 }
 
+strong, b {
+  color: $dark-gray;
+  font-weight: 600;
+}
+
 h1, h2, h3, h4, h5, h6 {
-  margin: 1em 0 0.5em;
+  margin: 1.2em 0 0.6em;
   line-height: 1.2;
   font-family: $header-font-family;
-  font-weight: bold;
+  font-weight: 600;
+  color: $heading-color;
 }
 
 h1 {
-  // margin: 4em 0 0.5em;
-  margin-top: 1em;
+  margin-top: 1.25em;
   font-size: $type-size-3;
+  font-weight: 600;
 }
 
 h2 {
@@ -118,13 +126,16 @@ blockquote {
 /* links */
 
 a {
-  
+  color: $link-color;
+  text-decoration: none;
+
   &:focus {
     @extend %tab-focus;
   }
 
   &:hover,
   &:active {
+    color: $link-color-hover;
     outline: 0;
   }
 }
