@@ -81,12 +81,15 @@
 
     &--compact {
         .pub-abbr {
-            flex: 0 0 104px;
-            padding-top: 0.18rem;
+            flex: 0 0 240px;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
 
             @include breakpoint(max-width $small) {
                 flex: none;
-                padding-top: 0;
+                justify-content: flex-start;
             }
         }
     }

@@ -15,6 +15,8 @@
           <div class="pub-title">
             {% if link.pdf %}
               <a href="{{ link.pdf }}" target="_blank" rel="noopener">{{ link.title }}</a>
+            {% elsif link.openreview %}
+              <a href="{{ link.openreview }}" target="_blank" rel="noopener">{{ link.title }}</a>
             {% elsif link.website %}
               <a href="{{ link.website }}" target="_blank" rel="noopener">{{ link.title }}</a>
             {% elsif link.page %}
@@ -30,6 +32,9 @@
           <div class="pub-links">
             {% if link.pdf %}
               <a href="{{ link.pdf }}" class="pub-btn" role="button" target="_blank" rel="noopener">PDF</a>
+            {% endif %}
+            {% if link.openreview %}
+              <a href="{{ link.openreview }}" class="pub-btn" role="button" target="_blank" rel="noopener">OpenReview</a>
             {% endif %}
             {% if link.website %}
               <a href="{{ link.website }}" class="pub-btn" role="button" target="_blank" rel="noopener">Website</a>

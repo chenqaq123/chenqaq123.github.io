@@ -21,6 +21,7 @@ I am a PhD student at Fudan University. My research interests include AI securit
   - School of Software · GPA: 3.78/4.00 (Rank: 2/105)
 
 # News
+- <span class="news-date">[Dec. 2026]</span> *Looking Is Not Grounding* is accepted to ICLR 2027.
 - <span class="news-date">[Nov. 2026]</span> SSV-Guard is accepted to KDD 2027.
 
 # Internships

@@ -1,4 +1,16 @@
 main:
+  - title: "Looking Is Not Grounding: Rethinking Attention-Based Hallucination Detection and Mitigation in LVLMs"
+    authors: "<strong>Guanxu Chen</strong>, Mi Zhang, Geng Hong, Haofen Wang, Mi Wen, Xiaoyu You, Min Yang"
+    conference_short: "ICLR 2027"
+    conference: "International Conference on Learning Representations <strong>(ICLR)</strong>, 2027."
+    pdf: "https://openreview.net/pdf?id=N2p3nCZGx6"
+    openreview: "https://openreview.net/forum?id=N2p3nCZGx6"
+    # image: /images/pub_looking_not_grounding_teaser.png
+    # code:
+    # page:
+    # bibtex:
+    # notes:
+
   - title: "Adaptive Concept Erasure in Diffusion Models via Sparse Steering Vectors"
     authors: "<strong>Guanxu Chen</strong>, Huming Qiu, Mi Zhang, Zhenxing Qian, Yun Xiong, Xiaoyang Wang, Zhibo Zhang, Min Yang"
     conference_short: "KDD 2027"
